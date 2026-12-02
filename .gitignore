@@ -1,25 +1,9 @@
-@"
-# Secrets & Certificates
-.env
+﻿.env
 *.env
 !.env.example
-*.key
-*.crt
-*.pem
-
-# Python
 venv/
-.venv/
 __pycache__/
-*.py[cod]
-
-# Node / React
+*.pyc
 node_modules/
-frontend/dist/
-.vite/
-
-# OS / IDE
+dist/
 .DS_Store
-.vscode/
-"@ | Out-File -Encoding utf8 .gitignore
-    
